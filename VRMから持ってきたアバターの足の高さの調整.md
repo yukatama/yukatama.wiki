@@ -15,10 +15,11 @@ nikawa法を元に後から再変換して足の高さの補正だけ取り込�
 おそらく以下の方法で問題ないはず。
 
 1. 現状のプロジェクトのバックアップを取る。GitHub for Unityなどで管理していれば楽。
-2. VRMを放り込んだ時にできるprefabを選び、Duplicate and Convert for VRChatの手順をniwaka法を適用して再実行
+2. VRMを放り込んだ時にできるprefabを選び、Duplicate and Convert for VRChatの手順をniwaka法を適用して上書き再実行
 3. "元の名前"(VRChat).prefab というファイルが更新されるので、これだけ受け入れる
 4. 他にも"元の名前"(VRChat).Materials、"元の名前"(VRChat).VRChat以下のファイルが変更されるので、これらの変更はバックアップから取り消す
-5. シーン配置済みのアバターに対してAnimator>Avatarの設定が消えているので、新しく変換されたprefab内にあるVrmAvatarを選択する
+5. シーンに新たに配置されたアバターは削除し、無効化された元の配置済みアバターを有効化
+6. 元のアバターに対してAnimator>Avatarの設定が消えているので、新しく変換されたprefab内にあるVrmAvatarを選択する
 
 以上でVRChat上では足の高さがniwaka法の通りに補正されるが、視点の高さがずれているはずなので以下の作業も追加で行う。
 
