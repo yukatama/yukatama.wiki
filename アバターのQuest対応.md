@@ -1,5 +1,6 @@
 # 概要
 Unityの中だけでQuest対応するツールを色々と試して自分的に納得いくフローができたので簡単にまとめ。
+2018用に作ったフローだけど、2019だとMesh Simplifyを使って作ったメッシュがVRChat内で見えなかったり、色々と課題があるみたい。
 
 # 使うツール
 - [ModelBoneDeleter](https://booth.pm/ja/items/1484630) - 無料
